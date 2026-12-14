@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>О нас | Fleur Boutique</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fff9f6;
+            font-family: Georgia, serif;
+            color: #543b3b;
+        }
+
+        .navbar {
+            background-color: #713f48;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(55, 25, 35, 0.4), rgba(55, 25, 35, 0.4)),
+            url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1400');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .section-title {
+            color: #914e5b;
+        }
+
+        .info-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(100, 50, 50, 0.08);
+        }
+
+        .main-img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        footer {
+            background-color: #713f48;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">🌸 Fleur Boutique</a>
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="index.html">Главная</a>
+            <a class="nav-link active" href="about.html">О нас</a>
+            <a class="nav-link" href="contact.html">Контакты</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1 class="display-3">Наша история</h1>
+        <p class="fs-5">Создаём красоту в каждом букете</p>
+    </div>
+</section>
+
+<div class="container py-5">
+    <div class="row align-items-center g-5">
+        <div class="col-md-6">
+            <img class="main-img"
+                 src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=900"
+                 alt="Цветочная композиция">
+        </div>
+
+        <div class="col-md-6">
+            <h2 class="section-title mb-4">Добро пожаловать в Fleur Boutique</h2>
+            <p>
+                Fleur Boutique — это цветочный магазин,
+                где каждый букет создаётся с любовью и вниманием.
+            </p>
+            <p>
+                Мы верим, что цветы способны передавать эмоции,
+                радовать близких и делать обычные дни особенными.
+            </p>
+            <p>
+                Наша цель — дарить красоту, нежность и хорошее настроение
+                каждому клиенту.
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="container pb-5">
+    <h2 class="text-center section-title mb-4">Почему выбирают нас?</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="info-box text-center h-100">
+                <h1>🌷</h1>
+                <h4>Свежие цветы</h4>
+                <p>Мы тщательно выбираем цветы для каждого букета.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="info-box text-center h-100">
+                <h1>🎀</h1>
+                <h4>Красивое оформление</h4>
+                <p>Каждая композиция оформляется с особым вниманием.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="info-box text-center h-100">
+                <h1>💗</h1>
+                <h4>Забота о клиентах</h4>
+                <p>Помогаем подобрать букет для любого события.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="text-center p-4">
+    <p class="mb-0">© 2026 Fleur Boutique | Цветы с любовью</p>
+</footer>
+
+</body>
+</html>
